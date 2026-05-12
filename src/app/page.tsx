@@ -1,4 +1,3 @@
-import Link from "next/link";
 
 const features = [
   {
@@ -45,12 +44,12 @@ export default function Home() {
             we&apos;ll show you the upgrades with the best return on investment
             — plus the incentives you qualify for.
           </p>
-          <Link
+          <a
             href="/questionnaire"
             className="mt-10 inline-block rounded-full bg-white px-8 py-4 text-lg font-semibold text-green-700 shadow-lg transition hover:bg-green-50 hover:shadow-xl"
           >
             Get Your Recommendations
-          </Link>
+          </a>
         </div>
       </section>
 
@@ -99,12 +98,12 @@ export default function Home() {
         <p className="mt-4 text-gray-500">
           It takes about 2 minutes. No account required.
         </p>
-        <Link
+        <a
           href="/questionnaire"
           className="mt-8 inline-block rounded-full bg-green-600 px-8 py-4 text-lg font-semibold text-white shadow-lg transition hover:bg-green-700 hover:shadow-xl"
         >
           Get Started
-        </Link>
+        </a>
       </section>
 
       {/* Footer */}
